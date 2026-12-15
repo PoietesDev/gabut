@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Itachi Crow Vanish (Google Meet)",
+  "version": "1.0.0",
+  "description": "Simpan background kosong (B) dan picu efek gagak menghilang (G) pada stream kamera Google Meet.",
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
